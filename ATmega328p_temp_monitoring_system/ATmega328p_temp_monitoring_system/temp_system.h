@@ -5,7 +5,8 @@
  *  Author: babya
  */ 
 
-/*Design and implement a system using a LM35 temperature sensor and a microcontroller to achieve the following: 
+/*
+  Design and implement a system using a LM35 temperature sensor and a microcontroller to achieve the following: 
   Temperature Measurement: Read the analog output from the LM35 and convert it to a Celsius value. 
   Dual Output: Display the real-time temperature on a 16x2 LCD and simultaneously transmit the data to a PC Serial Monitor using UART. 
   Status Indicator: Blink an LED at 0.5-second intervals to indicate the machine is operational. 
