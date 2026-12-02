@@ -5,6 +5,12 @@
  *  Author: babya
  */ 
 
+/*Design and implement a system using a LM35 temperature sensor and a microcontroller to achieve the following: 
+  Temperature Measurement: Read the analog output from the LM35 and convert it to a Celsius value. 
+  Dual Output: Display the real-time temperature on a 16x2 LCD and simultaneously transmit the data to a PC Serial Monitor using UART. 
+  Status Indicator: Blink an LED at 0.5-second intervals to indicate the machine is operational. 
+  Software Constraint: You must implement a custom delay function (e.g., my_delay_ms) to manage the timing, rather than using the standard built-in delay library.
+*/
 
 #ifndef TEMP_SYSTEM_H_
 #define TEMP_SYSTEM_H_
